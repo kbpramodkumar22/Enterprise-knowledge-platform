@@ -1,0 +1,10 @@
+Enterprise AI Knowledge Platform
+Synthetic Review Test Document
+
+Document ID: REVIEW-TEST-001
+
+Purpose:
+Testing document submission, reviewer approval,
+rejection handling, and audit history.
+
+This document contains synthetic test information only.

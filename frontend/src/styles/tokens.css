@@ -1,0 +1,65 @@
+:root {
+  /* Deep Midnight Navy Surfaces */
+  --bg-canvas: #040814;
+  --bg-canvas-elevated: #070e21;
+  --bg-surface: rgba(11, 20, 42, 0.72);
+  --bg-surface-solid: #0b142a;
+  --bg-subtle: rgba(15, 29, 58, 0.68);
+  --bg-hover: rgba(30, 58, 108, 0.35);
+  --bg-sidebar: rgba(7, 13, 30, 0.88);
+
+  /* Glass Borders & Glows */
+  --border-hairline: rgba(56, 189, 248, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.32);
+  --border-violet: rgba(139, 92, 246, 0.28);
+
+  /* Typography */
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+
+  /* Electric Cyan, Cobalt & Violet Accents */
+  --accent-cyan: #22d3ee;
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #2563eb;
+  --accent-primary-soft: rgba(34, 211, 238, 0.12);
+  --accent-indigo: #8b5cf6;
+
+  /* Semantic Status */
+  --status-success: #34d399;
+  --status-success-bg: rgba(16, 185, 129, 0.14);
+  --status-success-border: rgba(52, 211, 153, 0.35);
+
+  --status-warning: #fbbf24;
+  --status-warning-bg: rgba(245, 158, 11, 0.14);
+  --status-warning-border: rgba(251, 191, 36, 0.35);
+
+  --status-danger: #fb7185;
+  --status-danger-bg: rgba(244, 63, 94, 0.14);
+  --status-danger-border: rgba(251, 113, 133, 0.35);
+
+  --status-info: #38bdf8;
+  --status-info-bg: rgba(56, 189, 248, 0.14);
+  --status-info-border: rgba(56, 189, 248, 0.35);
+
+  --status-neutral: #cbd5e1;
+  --status-neutral-bg: rgba(148, 163, 184, 0.12);
+  --status-neutral-border: rgba(148, 163, 184, 0.25);
+
+  /* Typography Families */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout */
+  --sidebar-width: 256px;
+  --topbar-height: 62px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* 3D Depth & Glow Shadows */
+  --shadow-xs: 0 4px 16px rgba(2, 6, 23, 0.45);
+  --shadow-sm: 0 8px 28px rgba(2, 6, 23, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-glow-cyan: 0 0 24px rgba(34, 211, 238, 0.18), 0 12px 32px rgba(2, 6, 23, 0.6);
+}
